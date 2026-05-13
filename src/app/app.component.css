@@ -1,0 +1,131 @@
+:root {
+    height: 100%;
+}
+
+.thermometer {
+    height: 800px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.thermometer img {
+    height: 100%;
+}
+
+.thermometer .base {
+    width: 69px;
+    aspect-ratio: 1/1;
+    position: absolute;
+    bottom: 84.5px;
+    border-radius: 50%;
+}
+
+.thermometer .spacer {
+    position: absolute;
+    width: 18px;
+    height: 45px;
+    bottom: 151px;
+    left: 50%;
+    transform: translateX(-54%);
+}
+
+.thermometer .spacer-top {
+    position: absolute;
+    width: 18px;
+    height: 25px;
+    left: 50%;
+    top: 84px;
+    transform: translateX(-54%);
+    background-color: #e9ecef;
+    border-radius: 10px 10px 0 0;
+}
+
+.progress.vertical {
+    position: absolute;
+    overflow: visible;
+    top: 90px;
+    left: 50%;
+    transform: translateX(-54%);
+    width: 18px;
+    height: 64.5%;
+    display: flex;
+    align-items: flex-end;
+    border-radius: 10px 10px 0 0;
+}
+
+.progress.vertical .progress-bar {
+    border-radius: 10px 10px 0 0 !important;
+}
+
+.thumb {
+    position: absolute;
+    left: 50%;
+    bottom: -1px;
+    width: 62px;
+    transform: translate(-50%, 12px);
+    cursor: grab;
+    z-index: 10;
+}
+
+.thumb i {
+    font-size: 14px;
+}
+
+.celsius-div {
+    position: absolute;
+    height: 100%;
+    width: 100px;
+    transform: translateX(-110%);
+    padding-top: 64px;
+    display: flex;
+    flex-direction: column  ;
+    align-items: center;
+}
+
+.fahrenheit-div {
+    position: absolute;
+    width: 100px;
+    transform: translateX(110%);
+    padding-top: 64px;
+    display: flex;
+    flex-direction: column  ;
+    align-items: center;
+}
+
+input.form-control{
+    width: 80px;
+}
+
+.invalid {
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.freezing {
+    background: #1254a0;
+    box-shadow: 0 0 10px #1e6fd9;
+}
+
+.cold {
+    background: #1562bd;
+    box-shadow: 0 0 10px #2a7de1;
+}
+
+.mild {
+    background: #006f79;
+    box-shadow: 0 0 10px #2b8f8a;
+}
+
+.warm {
+    background: #fe8d00;
+    box-shadow: 0 0 10px #ff9a2e;
+}
+
+.hot {
+    background: #e35100;
+    box-shadow: 0 0 10px #ff6a1a;
+}
+

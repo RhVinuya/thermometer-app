@@ -1,0 +1,29 @@
+<div class="w-100 text-center pt-3 bg-white">
+  <h1>Temperature App</h1>
+</div>
+
+
+<div class="thermometer">
+  <img src="thermometer-1.png" />
+  <div class="base" [ngClass]="color"></div>
+  <div class="spacer" [ngClass]="color"></div>
+  <div class="spacer-top"></div>
+  <div class="progress vertical" (pointerdown)="startDrag($event)">
+    <div class="progress-bar w-100" role="progressbar" [ngClass]="color" [style.height.%]="percent"></div>
+    <div class="thumb" [style.bottom.%]="percent">
+      <div class="d-flex justify-content-between w-100">
+        <i class="bi bi-caret-right-fill text-primary"></i>
+        <i class="bi bi-caret-left-fill text-primary"></i>
+      </div>
+    </div>
+  </div>
+  <div class="celsius-div text-center">
+    <label class="mb-2">Celsius (°C)</label>
+    <input type="number" class="form-control" [(ngModel)]="celsius" (ngModelChange)="onCelsiusChange($event)" />
+  </div>
+  <div class="fahrenheit-div text-center">
+    <label class="mb-2">Fahrenheit (°F)</label>
+    <input type="number" class="form-control" [(ngModel)]="fahrenheit" (ngModelChange)="onFahrenheitChange($event)" />
+  </div>
+  <label class="invalid text-danger" *ngIf="isOutOfRange">❌ Temperature must be between {{ min }} and {{ max }} degree celsius.</label>
+</div>
